@@ -1,0 +1,7 @@
+﻿  main.cpp
+E:\.Visual Studio\c++\fun\generative_population\main.cpp(59,13): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+E:\.Visual Studio\c++\fun\generative_population\main.cpp(123,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+E:\.Visual Studio\c++\fun\generative_population\main.cpp(123,67): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+E:\.Visual Studio\c++\fun\generative_population\main.cpp(176,81): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+E:\.Visual Studio\c++\fun\generative_population\main.cpp(176,66): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  generative_population.vcxproj -> E:\.Visual Studio\c++\fun\generative_population\x64\Debug\generative_population.exe
